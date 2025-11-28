@@ -1,0 +1,56 @@
+
+ * {
+  margin: 0;
+  box-sizing: border-box;
+}
+.header{
+  background-color:#1a1a2e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 50px;
+
+}
+.header ul{
+  width: 50vw;
+  display: flex;
+  justify-content:space-evenly;
+  padding: 0;
+  
+}
+.header ul li{
+  list-style: none;
+  padding: 4px;
+ 
+}
+.Link{
+  color: #e62211;
+  text-decoration: none;
+  &:hover{
+   color: #00ffe7;
+  text-shadow: 0 0 5px #00ffe7;
+  }
+ 
+}
+.notfound{
+  color:red;
+}
+.active{
+  background-color: rgb(175, 206, 175);
+  border: 0.5px  solid black;
+  padding:2px;
+  border-radius: 5px ;
+  color:white;
+}
+.center{
+  height: 30px;
+  display: flex;
+  align-items: center;
+  color:white;
+  background-color: rgb(67, 67, 237);
+  text-align: center;
+}
+
+
+
+

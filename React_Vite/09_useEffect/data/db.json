@@ -1,0 +1,19 @@
+{
+    "items":[
+        {
+            "id":1,
+            "checked":false,
+            "items":"Almonds, Unsalted"
+        },
+        {
+            "id":2,
+            "checked":false,
+            "items":"Almonds, salted"
+        },
+        {
+            "id":3,
+            "checked":false,
+            "items":"pizza"
+        }
+    ]
+}

@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: black;
+  padding: 20px;
+}
+
+.posts {
+  
+  list-style: none;
+  padding-left: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.posts li {
+  background-color: #003366;
+ 
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 16px;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.posts li:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(239, 233, 233, 0.959);
+}
+
+.posts p {
+  margin-bottom: 12px;
+ color:white;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.delete {
+  background-color: #e74c3c;
+  margin-right: 10px;
+}
+
+.delete:hover {
+  background-color: #c0392b;
+}
+
+.edit {
+  background-color: #8e44ad;
+}
+
+.edit:hover {
+  background-color: #6c3483;
+}

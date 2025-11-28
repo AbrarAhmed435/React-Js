@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "checked": false,
+      "name": "Watermelon"
+    },
+    {
+      "id": "3",
+      "checked": false,
+      "name": "Wheat"
+    },
+    {
+      "id": "4",
+      "checked": false,
+      "name": "Mangoes"
+    }
+  ]
+}
